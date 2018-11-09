@@ -1,4 +1,3 @@
-
 Testing the top 100 most popular games
 ==================================
 
@@ -124,6 +123,15 @@ Testing the top 100 most popular games
 1) [Quake Champions](https://lutris.net/games/quake-champions/) (Optized) **TODO:** After dxvk-cache-pool is implemented, I must delete the included shader cache.
 1) [Quake Champions PTS](https://lutris.net/games/quake-champions-pts/) (Optized) **TODO:** After dxvk-cache-pool is implemented, I must delete the included shader cache.
 
-Need testing (Help is welcome)
+**Need testing** (Help is welcome)
 
 1) [Path of Exile](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
+
+**Other stuff**
+
+We shouldn't add instructions for esync in the installers because:
+
+* Most likely it won't require manual steps in the future.
+* It make no sense to add the same guide to all games.
+* I have the same opinion about adding the required version of the drivers to use DXVK in every single game.
+* In general, anything that needs to be added to every game's description should be avoided because it will make Lutris really hard to maintain.
