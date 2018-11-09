@@ -127,11 +127,11 @@ Testing the top 100 most popular games
 
 1) [Path of Exile](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
 
-**Other stuff**
+**TO DISCUSS**
 
-We shouldn't add instructions for esync in the installers because:
+We shouldn't add instructions for esync and dxvk drivers in the installers because:
 
 * Most likely it won't require manual steps in the future.
 * It make no sense to add the same guide to all games.
-* I have the same opinion about adding the required version of the drivers to use DXVK in every single game.
-* In general, anything that needs to be added to every game's description should be avoided because it will make Lutris really hard to maintain.
+* It makes Lutris much harder to maintain properly.
+* It would make sense to add a link to the wiki. To a section like "Most common problems with Lutris". But through the webpage development, not to every single installer one by one.
