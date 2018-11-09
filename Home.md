@@ -134,4 +134,5 @@ We shouldn't add instructions for esync and dxvk drivers in the installers becau
 * Most likely it won't require manual steps in the future.
 * It make no sense to add the same guide to all games.
 * It makes Lutris much harder to maintain properly.
-* It would make sense to add a link to the wiki. To a section like "Most common problems with Lutris". But through the webpage development, not to every single installer one by one.
+
+It would make sense to add a link to the wiki. To a section like "Most common problems with Lutris". But through the webpage development, not to every single installer one by one.
