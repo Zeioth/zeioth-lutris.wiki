@@ -117,7 +117,8 @@ Testing the top 100 most popular games
 1) [Doom 2016](https://lutris.net/games/doom/)
 1) [The Witcher 2](https://lutris.net/games/the-witcher-enhanced-edition/) (+300% performance optimization)
 1) [The Witcher 1](https://lutris.net/games/the-witcher-enhanced-edition/) (+50% performance optimization)
-2) [Killer is Dead](https://lutris.net/games/killer-is-dead/) (Optized) **TODO:** Need revision after VK9 is released.
+1) [Killer is Dead](https://lutris.net/games/killer-is-dead/) (Optized) **TODO:** Need revision after VK9 is released.
+1) [Quake Champions](https://lutris.net/games/quake-champions/) (Optized) **TODO:** After dxvk-cache-pool is implemented, I must delete the included shader cache.
 
 Need testing (Help is welcome)
 
