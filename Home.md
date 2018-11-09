@@ -14,4 +14,4 @@ Testing the top 50 Lutris games
 
 Need testing (Help is welcome)
 
-1) Path of exile (Fails in DX11 mode)
+1) Path of exile (Freezes in DX11 mode)
