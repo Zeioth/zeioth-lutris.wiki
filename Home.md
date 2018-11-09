@@ -105,9 +105,9 @@ Testing the top 100 most popular games
 1) Warhammer: Vermintide 2 (5k players)
 
 
-**Games from the list I've already tested:**
+**Games from the list I've already tested, optimized, and reviewed:**
 
-* [Path of Exile](https://lutris.net/games/path-of-exile/)
+* 13) [Path of Exile](https://lutris.net/games/path-of-exile/)
 
 
 **Not in the top 50, but I've tested them anyway:**
