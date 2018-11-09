@@ -125,7 +125,7 @@ Already tested, optimized, and reviewed:
 
 **Need testing** (Help is welcome)
 
-1) [Path of Exile](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
+1) [Path of Exile w/ DXVK](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
 
 **DESIGN SUGGESTIONS**
 
