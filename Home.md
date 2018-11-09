@@ -127,7 +127,7 @@ Already tested, optimized, and reviewed:
 
 1) [Path of Exile](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
 
-**TO DISCUSS**
+**DESIGN SUGGESTIONS**
 
 We shouldn't add instructions for esync and dxvk drivers in the installers because:
 
