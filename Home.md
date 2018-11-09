@@ -114,7 +114,7 @@ Already tested, optimized, and reviewed:
 
 **Not in the top 100, but I've tested them anyway:**
 
-1) [Deltarune](https://lutris.net/games/deltarune/) (Added and tested the day of the game release)
+1) [Deltarune](https://lutris.net/games/deltarune/) (Added and tested the day of the game release) **TODO:** It will be optimized after strangle is implemented.
 1) [Crash Bandicoot N. Sane Trilogy](https://lutris.net/games/crash-bandicoot-n-sane-trilogy/) **TODO:** It will be optimized after strangle is implemented.
 1) [Doom 2016](https://lutris.net/games/doom/) (Tested & reviewed) **TODO:** It will be optimized after strangle is implemented.
 1) [The Witcher 2](https://lutris.net/games/the-witcher-enhanced-edition/) (Optimized +350%)
