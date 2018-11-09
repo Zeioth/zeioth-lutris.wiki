@@ -103,7 +103,7 @@ Testing the top 100 most popular games
 1) Fallout: New Vegas (5k players)
 1) Warhammer: Vermintide 2 (5k players)
 
-**Other TODOS**
+**TODO list extra (Games not avaliable in Steam)**
 1) [Overwatch](https://lutris.net/games/overwatch/) (I wanna make the description less scary)
 
 **Games from the list I've already tested, optimized, and reviewed:**
