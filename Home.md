@@ -114,11 +114,11 @@ Testing the top 100 most popular games
 
 1) [Deltarune](https://lutris.net/games/deltarune/)
 1) [Crash Bandicoot N. Sane Trilogy](https://lutris.net/games/crash-bandicoot-n-sane-trilogy/) **TODO:** It will be optimized after strangle is implemented.
-1) [Doom 2016](https://lutris.net/games/doom/) (3k users right now)
+1) [Doom 2016](https://lutris.net/games/doom/)
 1) [The Witcher 2](https://lutris.net/games/the-witcher-enhanced-edition/) (+300% performance optimization)
 1) [The Witcher 1](https://lutris.net/games/the-witcher-enhanced-edition/) (+50% performance optimization)
 2) [Killer is Dead](https://lutris.net/games/killer-is-dead/) (Optized) **TODO:** Need revision after VK9 is released.
 
 Need testing (Help is welcome)
 
-1) Path of exile (Start fine but freezes on my end)
+1) [Path of Exile](https://lutris.net/games/path-of-exile/) (Start fine but freezes on my end)
