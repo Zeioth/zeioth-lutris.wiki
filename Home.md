@@ -8,7 +8,7 @@ Testing the top 100 most popular games
 1) Counter-Strike: Global Offensive (573k players)
 1) Tom Clancy's Rainbow Six Siege (129k players)
 1) MONSTER HUNTER: WORLD (104k players)
-1) Warframe (81k players)
+1) [Warframe](https://lutris.net/games/warframe/) (81k players)
 1) Grand Theft Auto V (76k players)
 1) 太吾绘卷 (71k players)
 1) Rocket League (67k players)
@@ -107,7 +107,8 @@ Testing the top 100 most popular games
 
 **Games from the list I've already tested, optimized, and reviewed:**
 
-* 13) [Path of Exile](https://lutris.net/games/path-of-exile/)
+* 6) [Warframe](https://lutris.net/games/warframe/) (Tested)
+* 13) [Path of Exile](https://lutris.net/games/path-of-exile/) (Tested & reviewed)
 
 
 **Not in the top 100, but I've tested them anyway:**
