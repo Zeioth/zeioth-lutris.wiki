@@ -104,6 +104,8 @@ Testing the top 100 most popular games
 1) Fallout: New Vegas (5k players)
 1) Warhammer: Vermintide 2 (5k players)
 
+**Other TODOS**
+1) [Overwatch](https://lutris.net/games/overwatch/) (I wanna make the description less scary)
 
 **Games from the list I've already tested, optimized, and reviewed:**
 
@@ -121,7 +123,6 @@ Testing the top 100 most popular games
 1) [Killer is Dead](https://lutris.net/games/killer-is-dead/) (Optized) **TODO:** Need revision after VK9 is released.
 1) [Quake Champions](https://lutris.net/games/quake-champions/) (Optized) **TODO:** After dxvk-cache-pool is implemented, I must delete the included shader cache.
 1) [Quake Champions PTS](https://lutris.net/games/quake-champions-pts/) (Optized) **TODO:** After dxvk-cache-pool is implemented, I must delete the included shader cache.
-1) [Overwatch](https://lutris.net/games/quake-champions-pts/) (Confirmed to be 100% functional by Tannis)
 
 Need testing (Help is welcome)
 
