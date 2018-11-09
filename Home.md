@@ -106,11 +106,11 @@ Testing the top 100 most popular games
 **TODO list extra (Games not avaliable in Steam)**
 1) [Overwatch](https://lutris.net/games/overwatch/) (I wanna make the description less scary)
 
-**Games from the list I've already tested, optimized, and reviewed:**
+Already tested, optimized, and reviewed:
+--------------------------------------------------------------------------
 
 * 6) [Warframe](https://lutris.net/games/warframe/) (Tested)
 * 13) [Path of Exile](https://lutris.net/games/path-of-exile/) (Tested & reviewed)
-
 
 **Not in the top 100, but I've tested them anyway:**
 
