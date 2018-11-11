@@ -3,7 +3,7 @@ Testing the top 100 most popular games
 
 **TODO list:**
 1) PLAYERUNKNOWN'S BATTLEGROUNDS
-1)  Dota 2 (726k players)
+1) [Dota 2](https://lutris.net/games/dota-2/) (726k players)
 1) Counter-Strike: Global Offensive (573k players)
 1) Tom Clancy's Rainbow Six Siege (129k players)
 1) MONSTER HUNTER: WORLD (104k players)
@@ -109,6 +109,7 @@ Testing the top 100 most popular games
 Already tested, optimized, and reviewed:
 --------------------------------------------------------------------------
 
+* 2) [Dota 2](https://lutris.net/games/dota-2/) (Tested & Reviewed)
 * 6) [Warframe](https://lutris.net/games/warframe/) (Tested)
 * 10) [Team Fortress 2](https://lutris.net/games/team-fortress-2/) (Tested & Reviewed)
 * 13) [Path of Exile](https://lutris.net/games/path-of-exile/) (Tested & reviewed)
