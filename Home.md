@@ -11,7 +11,7 @@ Testing the top 100 most popular games
 1) Grand Theft Auto V (76k players)
 1) 太吾绘卷 (71k players)
 1) Rocket League (67k players)
-1) Team Fortress 2 (56k players)
+1) [Team Fortress 2](https://lutris.net/games/team-fortress-2/) (56k players)
 1) ARK: Survival Evolved (49k players)
 1) Football Manager 2018 (46k players)
 1) [Path of Exile](https://lutris.net/games/path-of-exile/) (45k players)
@@ -110,6 +110,7 @@ Already tested, optimized, and reviewed:
 --------------------------------------------------------------------------
 
 * 6) [Warframe](https://lutris.net/games/warframe/) (Tested)
+* 10) [Team Fortress 2](https://lutris.net/games/team-fortress-2/) (Tested & Reviewed)
 * 13) [Path of Exile](https://lutris.net/games/path-of-exile/) (Tested & reviewed)
 
 **Not in the top 100, but I've tested them anyway:**
