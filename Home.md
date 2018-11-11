@@ -25,7 +25,7 @@ Testing the top 100 most popular games
 1) Paladins (29k players)
 1) Fallout 4 (28k players)
 1) Arma 3 (26k players)
-1) Terraria (24k players)
+1) [Terraria](https://lutris.net/games/terraria/) (24k players)
 1) 中国式家长 / Chinese Parents (24k players)
 1) Pathfinder: Kingmaker (23k players)
 1) The Elder Scrolls Online (22k players)
@@ -113,6 +113,7 @@ Already tested, optimized, and reviewed:
 * 6) [Warframe](https://lutris.net/games/warframe/) (Tested)
 * 10) [Team Fortress 2](https://lutris.net/games/team-fortress-2/) (Tested & Reviewed)
 * 13) [Path of Exile](https://lutris.net/games/path-of-exile/) (Tested & reviewed)
+* 24) [Terraria](https://lutris.net/games/terraria/) (Tested & reviewed)
 
 **Not in the top 100, but I've tested them anyway:**
 
